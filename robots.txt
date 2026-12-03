@@ -5,3 +5,4 @@ Sitemap: https://oguzhankynk.github.io/sitemap.xml
 Sitemap: https://oguzhankynk.github.io/atlOS/sitemap.xml
 Sitemap: https://oguzhankynk.github.io/wireforge/sitemap.xml
 Sitemap: https://oguzhankynk.github.io/qemu-ntb/sitemap.xml
+Sitemap: https://oguzhankynk.github.io/ntb-lab/sitemap.xml
