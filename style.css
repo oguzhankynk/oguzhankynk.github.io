@@ -49,4 +49,5 @@ article {
 
 article p { margin: 0.25rem 0; }
 
-.links { display: flex; gap: 1.25rem; margin-top: 0.75rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.75rem; }
+.links a { white-space: nowrap; }
