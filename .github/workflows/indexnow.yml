@@ -1,0 +1,23 @@
+name: indexnow
+# Tells Bing, Yandex and the other IndexNow search engines about changed pages
+# of this site and of the project sites below it.
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Submit every page, not only the changed ones
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [".github/workflows/indexnow.yml", "scripts/indexnow.py"]
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/indexnow.py ${{ (github.event_name == 'push' || inputs.all) && '--all' || '' }}
