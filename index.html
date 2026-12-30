@@ -69,6 +69,30 @@
       <h2>Projects</h2>
 
       <article>
+        <h3><a href="https://oguzhankynk.github.io/qemu-ntb/">qemu-ntb</a></h3>
+        <p>A virtual PCIe NTB (non-transparent bridge) for QEMU. Two VMs get
+          what two hosts get from an NTB adapter: memory windows into each
+          other's RAM, doorbells, scratchpads and a DMA engine, and the
+          unmodified Linux NTB stack (<code>ntb_transport</code>,
+          <code>ntb_netdev</code>, <code>ntb_perf</code>, the kernel
+          selftest) runs on it. Memory windows can map the peer's RAM
+          directly under KVM. Testing it turned up two Linux
+          <code>ntb_tool</code> bugs and a QEMU migration bug, with fixes
+          sent upstream.
+          <a href="https://oguzhankynk.github.io/ntb-lab/">ntb-lab</a>
+          builds on it: a kernel module that gives ordinary programs shared
+          memory, doorbells and DMA over NTB, with a two-VM tutorial.</p>
+        <p class="links">
+          <a href="https://oguzhankynk.github.io/qemu-ntb/">Docs</a>
+          <a href="https://oguzhankynk.github.io/qemu-ntb/getting-started/">Getting started</a>
+          <a href="https://oguzhankynk.github.io/qemu-ntb/performance/">Performance</a>
+          <a href="https://github.com/oguzhankynk/qemu-ntb">Source</a>
+          <a href="https://oguzhankynk.github.io/ntb-lab/tutorial/">ntb-lab tutorial</a>
+          <a href="https://github.com/oguzhankynk/ntb-lab">ntb-lab source</a>
+        </p>
+      </article>
+
+      <article>
         <h3><a href="https://oguzhankynk.github.io/atlOS/">atlOS</a></h3>
         <p>An experimental x86_64 operating system in C++17, written to learn
           how one works: GRUB2 boot, paging, a kernel heap, a cooperative
@@ -95,6 +119,23 @@
       </article>
 
       <article>
+        <h3>VxWorks projects</h3>
+        <p>Open-source tools for VxWorks 7, built and tested with the free
+          VxWorks SDK on QEMU.
+          <a href="https://github.com/oguzhankynk/vxworks_exporter">vxworks_exporter</a>
+          is a Prometheus exporter: a kernel module that serves per-task CPU
+          time, task states, stack usage, kernel heap and network counters,
+          so a VxWorks target can be monitored in Prometheus and Grafana.
+          <a href="https://github.com/oguzhankynk/tracy-vxworks">tracy-vxworks</a>
+          brings the client of the Tracy profiler to VxWorks processes, with
+          a demo that records a trace from VxWorks running in QEMU.</p>
+        <p class="links">
+          <a href="https://github.com/oguzhankynk/vxworks_exporter">vxworks_exporter</a>
+          <a href="https://github.com/oguzhankynk/tracy-vxworks">tracy-vxworks</a>
+        </p>
+      </article>
+
+      <article>
         <h3><a href="https://github.com/oguzhankynk/gridlane">gridlane</a></h3>
         <p>A layered, loosely coupled model for low-latency data distribution
           and messaging between processes and machines. Each process reads
@@ -111,47 +152,6 @@
         <p class="links">
           <a href="https://github.com/oguzhankynk/gridlane/wiki">Wiki</a>
           <a href="https://github.com/oguzhankynk/gridlane">Source</a>
-        </p>
-      </article>
-
-      <article>
-        <h3><a href="https://oguzhankynk.github.io/qemu-ntb/">qemu-ntb</a></h3>
-        <p>A virtual PCIe NTB (non-transparent bridge) for QEMU. Two VMs get
-          what two hosts get from an NTB adapter: memory windows into each
-          other's RAM, doorbells, scratchpads and a DMA engine, and the
-          unmodified Linux NTB stack (<code>ntb_transport</code>,
-          <code>ntb_netdev</code>, <code>ntb_perf</code>, the kernel
-          selftest) runs on it. Memory windows can map the peer's RAM
-          directly under KVM. Testing it turned up two Linux
-          <code>ntb_tool</code> bugs and a QEMU migration bug, with fixes
-          sent upstream.
-          <a href="https://oguzhankynk.github.io/ntb-lab/">ntb-lab</a>
-          builds on it: a kernel module that gives ordinary programs shared
-          memory, doorbells and DMA over NTB, with a two-VM tutorial.</p>
-        <p class="links">
-          <a href="https://oguzhankynk.github.io/qemu-ntb/">Docs</a>
-          <a href="https://oguzhankynk.github.io/qemu-ntb/getting-started/">Getting started</a>
-          <a href="https://oguzhankynk.github.io/qemu-ntb/performance/">Performance</a>
-          <a href="https://github.com/oguzhankynk/qemu-ntb">Source</a>
-          <a href="https://oguzhankynk.github.io/ntb-lab/tutorial/">ntb-lab tutorial</a>
-          <a href="https://github.com/oguzhankynk/ntb-lab">ntb-lab source</a>
-        </p>
-      </article>
-
-      <article>
-        <h3>VxWorks projects</h3>
-        <p>Open-source tools for VxWorks 7, built and tested with the free
-          VxWorks SDK on QEMU.
-          <a href="https://github.com/oguzhankynk/vxworks_exporter">vxworks_exporter</a>
-          is a Prometheus exporter: a kernel module that serves per-task CPU
-          time, task states, stack usage, kernel heap and network counters,
-          so a VxWorks target can be monitored in Prometheus and Grafana.
-          <a href="https://github.com/oguzhankynk/tracy-vxworks">tracy-vxworks</a>
-          brings the client of the Tracy profiler to VxWorks processes, with
-          a demo that records a trace from VxWorks running in QEMU.</p>
-        <p class="links">
-          <a href="https://github.com/oguzhankynk/vxworks_exporter">vxworks_exporter</a>
-          <a href="https://github.com/oguzhankynk/tracy-vxworks">tracy-vxworks</a>
         </p>
       </article>
     </section>
